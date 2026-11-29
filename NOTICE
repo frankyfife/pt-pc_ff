@@ -7,3 +7,8 @@ DirectX Agility SDKs. Releases up to and including 1.1.1 were published under th
 
 P.T. and all of its content belong to Konami; none of it is in this repository. The third-party code under
 third_party/ and the libraries fetched at build time keep their own licenses.
+
+Changed version. This branch (frankyfife/pt-pc_ff, steuerkanal-1.1.2) is modified from Hallway Engine 1.1.2 by
+LoreanXavier: it adds a local control channel for tools (docs/control.md), the PtDebug Lua functions
+(docs/lua_api.md), a held camera that moves by itself per frame, and debug switches on the player (hover, gravity,
+collision, input, walk speed). Built on Hallway Engine by LoreanXavier: https://github.com/LoreanXavier/pt-pc
